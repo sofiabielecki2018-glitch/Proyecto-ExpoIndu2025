@@ -1,0 +1,128 @@
+/* Estilos con tema oscuro violeta sencillo y elegante */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --violet-dark: #2D1B69;
+    --violet-medium: #6D28D9;
+    --violet-light: #8B5CF6;
+    --violet-soft: #C4B5FD;
+    --bg-dark: #0F172A;
+    --bg-medium: #1E293B;
+    --bg-light: #334155;
+    --text-light: #F1F5F9;
+    --text-gray: #94A3B8;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Header y Navegación */
+header {
+    text-align: center;
+    padding: 25px 0;
+    background: var(--bg-medium);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    color: var(--violet-soft);
+    margin-bottom: 15px;
+    font-size: 2.2rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--violet-medium);
+    color: rgb(255, 255, 255);
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--violet-light);
+    transform: translateY(-2px);
+}
+
+.drive{
+    font-family: Verdana;
+    color: var(--text-light);
+    margin: 20px 0 15px;
+    padding-bottom: 8px;
+}
+
+/* Contenido Principal */
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 25px;
+    background: var(--bg-medium);
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    color: var(--violet-soft);
+    margin: 20px 0 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--violet-medium);
+}
+
+p {
+    margin: 12px 10px;
+    font-size: 1.1rem;
+    color: var(--text-light);
+}
+/* Líneas divisorias */
+hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--violet-medium), transparent);
+    margin: 30px 0;
+}
+
+
+/* Página de código y mapa */
+.conexiones {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.conexiones img {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+pre{
+    font-family: Verdana;
+    margin: 0;
+    background: var(--bg-dark);
+    color: var(--violet-soft);
+    line-height: 1.3;
+}
+
+
+

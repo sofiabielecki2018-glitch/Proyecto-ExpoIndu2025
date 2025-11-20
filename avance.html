@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Avance - Proyecto Expotecnica</title>
+    <link rel="stylesheet" href="cssStyles/styles_avances.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <h1>Manual y Avance del Proyecto</h1>
+        <nav>
+            <a href="index.html" class="btn">Inicio</a>
+            <a href="materiales.html" class="btn">Materiales</a>
+            <a href="code_map.html" class="btn">Código y Mapa</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h2>Progreso del Proyecto</h2>
+        
+        <div class="materials-grid">
+            <div class="material-card">
+                <h3>Fase 1: Investigación</h3>
+                <p>Estudio de sensores y componentes</p>
+            </div>
+            
+            <div class="material-card">
+                <h3>Fase 2: Diseño</h3>
+                <p>Planificación del robot y conexiones</p>
+            </div>
+            
+            <div class="material-card">
+                <h3>Fase 3: Implementación</h3>
+                <p>Ensamblaje y programación</p>
+            </div>
+            
+            <div class="material-card">
+                <h3>Fase 4: Pruebas</h3>
+                <p>Optimización y ajustes</p>
+            </div>
+        </div>
+        
+        <h2>Manual de Usuario</h2>
+        
+        <!-- Enlace de descarga modificado-->
+        <div style="background: #1E293B; padding: 20px; border-radius: 10px; margin: 20px 0;">
+            <h3>Debajo encontrarán las descargas!</h3>
+            <br>
+            <a target="_blank" href="ARCHIVOS/ROBOTDESEGUIMIENTO-ESTRUCT.dwg" 
+            id="downloadLink"
+            data-filename="ROBOTDESEGUIMIENTO-.dwg"
+            class="btnes">
+            Descargar Plano
+        </a>
+        <a target="_blank" href="ARCHIVOS/robot de transporte.pdf"
+        id="downloadLink"
+        data-filename="ROBOTDESEGUIMIENTO-ESTRUCT.dwg"
+        class="btnes">
+        Descargar PDF
+        </a> 
+        <a target="_blank" href="ARCHIVOS/Manual de Uso.pdf"
+        id="downloadLink"
+        data-filename="ROBOTDESEGUIMIENTO-ESTRUCT.dwg"
+        class="btnes">
+        Descargar Manual de Uso
+        </a> 
+        </div>
+    </main>
+    
+    <!-- Enlace de descarga y agreggo javaScript para que podemos descargar el archivo de autocad -->
+    <script>
+        // Cuando se hace clic en el enlace de descarga
+        document.getElementById('downloadLink').addEventListener('click', function(event) {
+            event.preventDefault(); // Evita que se abra directamente en la misma pestaña
+            
+            const url = this.href;
+            const fileName = this.getAttribute('data-filename');
+
+            // Abre una nueva ventana/pestaña
+            const newWindow = window.open('', '_blank', 'width=400,height=200');
+
+            // Muestra un mensaje de descarga
+            newWindow.document.write(`
+                <html>
+                    <head><title>Descargando...</title></head>
+                    <body style="font-family: Arial; text-align: center; padding-top: 50px;">
+                        <h2>Iniciando descarga...</h2>
+                        <p>Archivo: <b>${fileName}</b></p>
+                        <p>Si no comienza automáticamente, <a href="${url}" download>haz clic aquí</a>.</p>
+                        <script>
+                            // Inicia la descarga automáticamente
+                            window.location.href = "${url}";
+                        <\/script>
+                    </body>
+                </html>
+            `);
+        });
+    </script>
+</body>
+</html>
